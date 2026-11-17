@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobTrack - Application Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2 class="logo">Job<span>Track.</span></h2>
+
+        <div class="profile">
+          <div class="avatar">K</div>
+          <div>
+            <h3>Kuldeep</h3>
+            <p>Job Seeker</p>
+          </div>
+        </div>
+
+        <nav>
+          <a href="#dashboard" class="active">▦ Dashboard</a>
+          <a href="#applySection">＋ Apply for Job</a>
+          <a href="#applications">▤ My Applications</a>
+          <a href="#adminSection">⚙️ Admin Panel</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <p>Manage your career journey.</p>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content" id="dashboard">
+        <header class="topbar">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back! Track your job applications.</p>
+          </div>
+          <div class="top-user"><span>🟢</span> Online</div>
+        </header>
+
+        <!-- Stats -->
+        <section class="stats">
+          <div class="stat-card">
+            <div class="stat-icon purple">▤</div>
+            <div>
+              <p>Total Applications</p>
+              <h2 id="totalApplicationShow">0</h2>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon green">✓</div>
+            <div>
+              <p >Active Jobs</p>
+              <h2>Active</h2>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon orange">⌕</div>
+            <div>
+              <p>Companies</p>
+              <h2 class="totalC">0</h2>
+            </div>
+          </div>
+        </section>
+
+        <!-- Apply Section -->
+        <section class="panel" id="applySection">
+          <div class="section-heading">
+            <div>
+              <h2>Apply for a Job</h2>
+              <p>Choose your company and preferred role.</p>
+            </div>
+            <span class="tag">New Application</span>
+          </div>
+
+          <div class="apply-form">
+            <div class="form-group">
+              <label>Company</label>
+              <select id="Cselect">
+                <option value="">Select Company</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Job Role</label>
+              <select id="selectR">
+                <option value="">Select Role</option>
+              </select>
+            </div>
+
+            <button id="applyBtn" class="primary-btn">
+              + Submit Application
+            </button>
+          </div>
+        </section>
+
+        <!-- Company Search -->
+        <section class="panel">
+          <div class="section-heading">
+            <div>
+              <h2>Explore Companies</h2>
+              <p>Search available companies.</p>
+            </div>
+          </div>
+
+          <input type="text" id="searchInp" placeholder="Search companies..." />
+
+          <ul id="companyList" class="company-list"></ul>
+        </section>
+
+        <!-- My Applications -->
+        <section class="panel" id="applications">
+          <div class="section-heading">
+            <div>
+              <h2>My Applications</h2>
+              <p>Manage your submitted applications.</p>
+            </div>
+            <span class="tag">My Jobs</span>
+          </div>
+
+          <div class="applicationC"></div>
+        </section>
+
+        <!-- Admin Panel -->
+        <section class="panel" id="adminSection">
+          <div class="section-heading">
+            <div>
+              <h2>Admin Panel</h2>
+            </div>
+            <button id="toogleStatusBtn" class="primary-btn">
+              Showing: Active
+            </button>
+          </div>
+
+          <ul id="adminC" class="admin-list"></ul>
+        </section>
+
+        <footer>© 2026 JobTrack. Built with HTML, CSS & JavaScript.</footer>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
