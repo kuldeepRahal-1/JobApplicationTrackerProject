@@ -26,8 +26,8 @@ Tech Stack
 
 Screenshot
 
-"JobTrack Dashboard" (./project%20jobTrack.jpg)
 
+https://github.com/kuldeepRahal-1/JobApplicationTrackerProject/blob/main/project%20jobTrack.jpg
 Installation
 
 1. Clone the repository:
